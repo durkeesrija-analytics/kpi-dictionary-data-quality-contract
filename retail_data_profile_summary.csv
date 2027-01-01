@@ -1,0 +1,6 @@
+metric,result,acceptance_criteria
+Rows,12.0,Informational
+Columns,9.0,Informational
+Exact duplicate rows,1.0,Target: 0
+Overall required-field completeness (%),97.22,Target: >=98%
+order_id completeness (%),100.0,Target: 100%
